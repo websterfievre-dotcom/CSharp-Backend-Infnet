@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/TP1/">
+    <Project Path="TP1/Exercicio05/Exercicio05.csproj" />
+    <Project Path="TP1/Exercicio06/Exercicio06.csproj" />
+    <Project Path="TP1/Exercicio07/Exercicio07.csproj" />
+    <Project Path="TP1/Exercicio08/Exercicio08.csproj" />
+    <Project Path="TP1/Exercicio09/Exercicio09.csproj" />
+    <Project Path="TP1/Exercicio10/Exercicio10.csproj" />
+  </Folder>
+</Solution>
