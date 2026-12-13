@@ -1,7 +1,2 @@
-# TP4 — Coleções, LINQ e tratamento de exceções
-
-Esta pasta será usada para os exercícios e projetos desta etapa.
-
-Cada exercício terá sua própria pasta (por exemplo, `TP4/Exercicio01/`), com um projeto C# independente e o enunciado como comentário no código.
-
-> A organização é uma proposta de estudos; os temas e enunciados definitivos seguirão o material fornecido para cada atividade.
+# TP4 — C# e ASP.NET Core
+.NET 8. Exercícios 1–7 e 11: projetos de console independentes. Exercícios 8, 10 e 12: ProductCatalog (Razor Pages). Execute `dotnet run --project ProductCatalog` ou selecione um projeto de console. O cadastro web demonstra o processamento de formulários sem persistência.

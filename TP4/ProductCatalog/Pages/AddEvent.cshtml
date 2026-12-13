@@ -1,0 +1,7 @@
+@page
+@model ProductCatalog.Pages.AddEventModel
+<h1>Cadastrar evento</h1>
+<form method="post"><label asp-for="Title">Título</label><input asp-for="Title" required/><label asp-for="Date">Data</label><input asp-for="Date" type="date" required/><label asp-for="Location">Local</label><input asp-for="Location" required/><button>Cadastrar</button></form>
+<div asp-validation-summary="All"></div>
+@if(Model.Submitted){<p>Evento cadastrado: @Model.Title — @Model.Date.ToShortDateString() — @Model.Location</p>}
+<a asp-page="/Index">Voltar</a>

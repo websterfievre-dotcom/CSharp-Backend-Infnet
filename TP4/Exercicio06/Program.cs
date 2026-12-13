@@ -1,0 +1,2 @@
+var logger=new Logger(); Action<string> log=logger.LogToConsole; log+=logger.LogToFile; log+=logger.LogToDatabase; log("Sistema iniciado.");
+class Logger { public void LogToConsole(string m)=>Console.WriteLine(m); public void LogToFile(string m)=>File.AppendAllText("log.txt",m+Environment.NewLine); public void LogToDatabase(string m)=>Console.WriteLine($"Banco (simulado): {m}"); }

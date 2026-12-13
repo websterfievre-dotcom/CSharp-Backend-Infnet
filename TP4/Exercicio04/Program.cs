@@ -1,0 +1,2 @@
+var sensor=new TemperatureSensor(); sensor.TemperatureExceeded+=t=>Console.WriteLine($"ALERTA: {t} °C"); while(true){Console.Write("Temperatura (ou sair): "); var input=Console.ReadLine(); if(input is null || input=="sair") break; if(double.TryParse(input,out var t)) sensor.Read(t); else Console.WriteLine("Valor inválido.");}
+class TemperatureSensor { public event Action<double>? TemperatureExceeded; public void Read(double value){if(value>100) TemperatureExceeded?.Invoke(value);} }

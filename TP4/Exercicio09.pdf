@@ -1,0 +1,45 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 852 >>
+stream
+BT /F1 12 Tf 50 780 Td 22 TL (TP4 - Exercicio 09) Tj
+T* (Estrutura do projeto ASP.NET Core) Tj
+T* (1. Qual a funcao da pasta Pages?) Tj
+T* (Armazena as Razor Pages (.cshtml) e seus modelos (.cshtml.cs).) Tj
+T* (Cada pagina pode conter a interface e os manipuladores de requisicoes.) Tj
+T* (2. O que faz Program.cs?) Tj
+T* (Configura os servicos, cria a aplicacao e define o pipeline HTTP.) Tj
+T* (Tambem mapeia as Razor Pages e inicia o servidor.) Tj
+T* (3. Onde sao configurados os servicos?) Tj
+T* (Em Program.cs, por meio de builder.Services, antes de builder.Build().) Tj
+T* (AddRazorPages registra os servicos necessarios para Razor Pages.) Tj
+T* (4. Como e feito o roteamento de URLs?) Tj
+T* (MapRazorPages registra as rotas das paginas com a diretiva @page.) Tj
+T* (Pages/Index.cshtml responde a / e Pages/AddProduct.cshtml a /AddProduct.) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1214
+%%EOF

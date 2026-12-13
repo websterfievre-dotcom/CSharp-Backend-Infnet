@@ -1,0 +1,1 @@
+Console.Write("Base: "); bool b=double.TryParse(Console.ReadLine(),out var width); Console.Write("Altura: "); bool h=double.TryParse(Console.ReadLine(),out var height); Func<double,double,double> area=(x,y)=>x*y; if(b&&h&&width>0&&height>0) Console.WriteLine($"Área: {area(width,height)}"); else Console.WriteLine("Medidas inválidas.");

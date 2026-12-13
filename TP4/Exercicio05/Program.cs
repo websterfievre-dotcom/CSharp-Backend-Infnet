@@ -1,0 +1,2 @@
+var manager=new DownloadManager(); manager.DownloadCompleted+=()=>Console.WriteLine("Download concluído!"); manager.Download();
+class DownloadManager { public event Action? DownloadCompleted; public void Download(){Console.WriteLine("Baixando..."); Thread.Sleep(2000); DownloadCompleted?.Invoke();} }
