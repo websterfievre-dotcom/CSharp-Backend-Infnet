@@ -1,7 +1,39 @@
 @page
 @model ProductCatalog.Pages.AddProductModel
+@*
+ENUNCIADO
+
+10 — Implementação de Formulário em Razor Pages
+
+Cadastros são uma funcionalidade central em aplicações web.
+
+Tarefas:
+- No projeto ProductCatalog, crie uma página AddProduct.cshtml.
+- Implemente um formulário com dois campos: Nome e Preço.
+- Ao submeter o formulário, exiba os dados preenchidos de volta na página.
+
+Esse exercício mostra o ciclo básico de entrada e exibição de dados no modelo Razor Pages.
+*@
+
+@* RESOLUÇÃO *@
+
 <h1>Cadastrar produto</h1>
-<form method="post"><label asp-for="Name">Nome</label><input asp-for="Name" required/><label asp-for="Price">Preço</label><input asp-for="Price" type="number" step="0.01" min="0.01" required/><button>Enviar</button></form>
+
+<form method="post">
+    <label asp-for="Name">Nome</label>
+    <input asp-for="Name" required />
+
+    <label asp-for="Price">Preço</label>
+    <input asp-for="Price" type="number" step="0.01" min="0.01" required />
+
+    <button type="submit">Enviar</button>
+</form>
+
 <div asp-validation-summary="All"></div>
-@if(Model.Submitted){<p>@Model.Name — @Model.Price.ToString("F2")</p>}
+
+@if (Model.Submitted)
+{
+    <p>@Model.Name — @Model.Price.ToString("F2")</p>
+}
+
 <a asp-page="/Index">Voltar</a>

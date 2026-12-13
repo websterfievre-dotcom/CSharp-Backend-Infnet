@@ -1,4 +1,30 @@
 @page
+@*
+ENUNCIADO
+
+8 — Construção de Aplicação Web com Razor Pages
+
+Aplicativos web baseados em Razor Pages são comuns em sistemas internos e portais administrativos.
+
+Tarefas:
+- Crie um novo projeto ASP.NET Core com Razor Pages.
+- Crie uma página inicial (Index.cshtml) que exiba uma lista com três produtos (nome e preço).
+- As informações podem estar fixas ou armazenadas em uma lista na página.
+- Configure navegação básica entre as páginas.
+
+Com este exercício você começa a construir aplicações web completas com estrutura MVC simplificada.
+*@
+
+@* RESOLUÇÃO *@
+
 <h1>Catálogo de produtos</h1>
-<ul><li>Teclado — R$ 100,00</li><li>Mouse — R$ 50,00</li><li>Monitor — R$ 900,00</li></ul>
-<a asp-page="/AddProduct">Cadastrar produto</a> | <a asp-page="/AddEvent">Cadastrar evento</a>
+
+<ul>
+    <li>Teclado — R$ 100,00</li>
+    <li>Mouse — R$ 50,00</li>
+    <li>Monitor — R$ 900,00</li>
+</ul>
+
+<a asp-page="/AddProduct">Cadastrar produto</a>
+|
+<a asp-page="/AddEvent">Cadastrar evento</a>
