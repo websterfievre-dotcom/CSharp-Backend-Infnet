@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header>
+      <Title>Instancia de Person</Title>
+      <Shortcut>addps</Shortcut>
+      <Description>Insere uma instância da classe Person com valores iniciais</Description>
+      <Author>Rinaldo Ferreira</Author>
+      <SnippetTypes>
+        <SnippetType>Expansion</SnippetType>
+      </SnippetTypes>
+    </Header>
+    <Snippet>
+      <Declarations>
+        <Literal>
+          <ID>nome</ID>
+          <ToolTip>Nome da pessoa</ToolTip>
+          <Default>"João"</Default>
+        </Literal>
+        <Literal>
+          <ID>sobrenome</ID>
+          <ToolTip>Sobrenome da pessoa</ToolTip>
+          <Default>"Silva"</Default>
+        </Literal>
+        <Literal>
+          <ID>nascimento</ID>
+          <ToolTip>Data de nascimento</ToolTip>
+          <Default>new DateTime(1990, 1, 1)</Default>
+        </Literal>
+      </Declarations>
+      <Code Language="csharp">
+        <![CDATA[
+            Person pessoa = new();
+            pessoa.Nome = $nome$;
+            pessoa.Sobrenome = $sobrenome$;
+            pessoa.Nascimento = $nascimento$;
+            pessoa.TipoDocumento = Person.DocumentoOficial.Cpf;
+            $end$
+        ]]>
+      </Code>
+    </Snippet>
+  </CodeSnippet>
+</CodeSnippets>
+
