@@ -27,4 +27,18 @@
     <Project Path="TP2/Parte04/Exercicio11/Exercicio11.csproj" />
     <Project Path="TP2/Parte04/Exercicio12/Exercicio12.csproj" />
   </Folder>
+  <Folder Name="/TP3/">
+    <Project Path="TP3/Exercicio01/Exercicio01.csproj" />
+    <Project Path="TP3/Exercicio02/Exercicio02.csproj" />
+    <Project Path="TP3/Exercicio03/Exercicio03.csproj" />
+    <Project Path="TP3/Exercicio04/Exercicio04.csproj" />
+    <Project Path="TP3/Exercicio05/Exercicio05.csproj" />
+    <Project Path="TP3/Exercicio06/Exercicio06.csproj" />
+    <Project Path="TP3/Exercicio07/Exercicio07.csproj" />
+    <Project Path="TP3/Exercicio08/Exercicio08.csproj" />
+    <Project Path="TP3/Exercicio09/Exercicio09.csproj" />
+    <Project Path="TP3/Exercicio10/Exercicio10.csproj" />
+    <Project Path="TP3/Exercicio11/Exercicio11.csproj" />
+    <Project Path="TP3/Exercicio12/Exercicio12.csproj" />
+  </Folder>
 </Solution>
